@@ -1,0 +1,23 @@
+# Compiled Java class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# IDE specific files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Build directories
+target/
+build/
+out/
+
+# Log files
+*.log
